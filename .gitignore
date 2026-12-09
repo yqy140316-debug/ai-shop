@@ -1,0 +1,15 @@
+﻿.tools/
+artifacts/
+.secrets/
+.env
+.env.*
+!.env.example
+config.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-*
+node_modules/
+dist/
